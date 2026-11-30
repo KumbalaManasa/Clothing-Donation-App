@@ -51,13 +51,13 @@ function NgoAuthForm() {
           />
           <input
             aria-label="Registration number"
-            placeholder="Registration / approval number (e.g. APPROVED-12345)"
+            placeholder="Registration / approval number"
             value={registrationNumber}
             onChange={(e) => setRegistrationNumber(e.target.value)}
           />
           <input
             aria-label="Operating city or address"
-            placeholder="Operating city or address (e.g. Siddipet, Telangana)"
+            placeholder="Operating city or address"
             value={address}
             onChange={(e) => setAddress(e.target.value)}
           />
