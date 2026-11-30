@@ -23,8 +23,8 @@ for dir in $NGINX_ROOTS; do
   fi
 done
 
-# Find where the old file index-BLk2Tc_b.js is located in /var or /usr or /srv
-OLD_ASSET=$(sudo find /var /usr /srv -name "index-BLk2Tc_b.js" 2>/dev/null | head -1 || true)
+# Find where any old bundle index-*.js is located in /var or /usr or /srv
+OLD_ASSET=$(sudo find /var /usr /srv -name "index-*.js" 2>/dev/null | head -1 || true)
 if [ -n "$OLD_ASSET" ]; then
   ASSET_ROOT=$(dirname $(dirname "$OLD_ASSET"))
   echo "Found live web root with old asset: $ASSET_ROOT"
